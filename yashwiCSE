@@ -1,0 +1,45 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+
+class Main {
+    public static void main(String[] args) {
+        int x;
+        int y;
+        int Q;
+        int R;
+        x=20;
+        y=3;
+        Q=x/y;
+        R=x%y;
+        System.out.println("Q="+Q);
+        System.out.println("R="+R); 
+    }
+}
+
+swapping
+class Main{
+    public static void main(String[] args){
+        int power,ninja,bottle;
+        power=20;
+        ninja=30;
+        system.out.println("power="+power+"ninja="+ninja);
+        bottle=power;
+        power=ninja;
+        ninja=power;
+        system.out.println("power="+power+"ninja="ninja);
+    }
+}
+  swapping without using 3rd variable
+  class Main{
+      public static void main(String[]args){
+          int x=5;
+          int y=10;
+          system.out.println("before sswapping x="+x);
+          system.out.println("after swsapping y="+y);
+          x=x^y;
+          y=x^y;
+          x=x^y;
+          system.out.println("before swapping x="+x);
+          system.out.println("after swapping y="+y);
+      }
+}
